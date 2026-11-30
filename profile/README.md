@@ -1,6 +1,6 @@
-<h1 align="center">🔐 Dev-Unidos</h1>
+<h1 align="center">🔐 Ionico SAS</h1>
 
-<p align="center">Repositorio principal de la organización privada <strong>Dev-Unidos</strong>.</p>
+<p align="center">Repositorio principal de la organización privada <strong>Ionico SAS</strong>.</p>
 
 ---
 
@@ -21,7 +21,7 @@
 
 ### 📁 ¿Qué es este repositorio?
 
-Este es el repositorio principal de la organización **Dev-Unidos**, un equipo privado de desarrollo enfocado en proyectos internos y colaboraciones estratégicas.
+Este es el repositorio principal de la organización **Ionico SAS**, un equipo privado de desarrollo enfocado en proyectos internos y colaboraciones estratégicas.
 
 Aquí encontrarás:
 
@@ -50,4 +50,4 @@ Nuestro stack incluye tecnologías modernas que priorizan rendimiento, mantenibi
 
 ---
 
-<h3 align="center">📌 Para uso exclusivo del equipo Dev-Unidos</h3>
+<h3 align="center">📌 Para uso exclusivo del equipo Ionico SAS</h3>
